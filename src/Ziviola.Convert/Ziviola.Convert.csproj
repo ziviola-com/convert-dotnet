@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+    <AssemblyName>Ziviola.Convert</AssemblyName>
+    <RootNamespace>Ziviola.Convert</RootNamespace>
+    <Version>0.1.0</Version>
+    <Authors>Ziviola</Authors>
+    <Description>Official .NET SDK for the Ziviola Convert API</Description>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <RepositoryUrl>https://github.com/ziviola-com/convert-dotnet</RepositoryUrl>
+  </PropertyGroup>
+</Project>
